@@ -65,7 +65,7 @@ Espacio colaborativo para compartir y mantener material de estudio actualizado.
 
 ## 🔄 Actualizaciones recientes
 
-- `2026-12-06` · **isi-2008-algebra-y-geometria-analitica** — Merge pull request #1 from apuntes-frre/claude/transcribir-algebra-y-geometria-analitica-programa-y-examenes
+- `2026-12-13` · **isi-2008-algebra-y-geometria-analitica** — Merge pull request #4 from apuntes-frre/claude/transcribir-algebra-y-geometria-analitica-unidad-2-matrices
 - `2026-12-06` · **isi-2008-matematica-discreta** — Merge pull request #1 from apuntes-frre/claude/transcribir-matematica-discreta-planificacion-y-tp-2015
 - `2026-12-01` · **isi-2008-sistemas-y-organizaciones** — Merge pull request #1 from apuntes-frre/claude/transcribir-sistemas-y-organizaciones-guia-tp-y-apunte-de-catedra
 - `2026-11-30` · **isi-2008-analisis-matematico-i** — Merge pull request #1 from apuntes-frre/claude/transcribir-analisis-matematico-i-teoria-practica-y-ranking
@@ -74,7 +74,7 @@ Espacio colaborativo para compartir y mantener material de estudio actualizado.
 ---
 
 <sub>
-🗓 Última actualización: 2026-12-06 ·
+🗓 Última actualización: 2026-12-13 ·
 📚 35 materias ·
 🎓 1 carrera ·
 📆 1 plan
