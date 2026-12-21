@@ -32,7 +32,7 @@ Espacio colaborativo para compartir y mantener material de estudio actualizado.
 - 📁 [`isi-2008-analisis-de-sistemas`](https://github.com/apuntes-frre/isi-2008-analisis-de-sistemas) — **Análisis de Sistemas**
 - 📁 [`isi-2008-analisis-matematico-i`](https://github.com/apuntes-frre/isi-2008-analisis-matematico-i) — **Análisis Matemático I** — Derivadas y diferencial apunte, Extremos y teoremas del valor medio apunte, Integrales definidas e impropias apunte
 - 📁 [`isi-2008-analisis-matematico-ii`](https://github.com/apuntes-frre/isi-2008-analisis-matematico-ii) — **Análisis Matemático II** — Derivadas parciales, Diferenciales, Gradiente derivadas direccionales
-- 📁 [`isi-2008-arquitectura-de-computadoras`](https://github.com/apuntes-frre/isi-2008-arquitectura-de-computadoras) — **Arquitectura de Computadoras** — 01 guia combinacionales, 00 guia codificacion, Guia sistemas numericos
+- 📁 [`isi-2008-arquitectura-de-computadoras`](https://github.com/apuntes-frre/isi-2008-arquitectura-de-computadoras) — **Arquitectura de Computadoras** — Guia autoestudio, 03 guia alu, 04 guia memoria central
 - 📁 [`isi-2008-comunicaciones`](https://github.com/apuntes-frre/isi-2008-comunicaciones) — **Comunicaciones**
 - 📁 [`isi-2008-diseno-de-sistemas`](https://github.com/apuntes-frre/isi-2008-diseno-de-sistemas) — **Diseño de Sistemas**
 - 📁 [`isi-2008-economia`](https://github.com/apuntes-frre/isi-2008-economia) — **Economía**
@@ -65,16 +65,16 @@ Espacio colaborativo para compartir y mantener material de estudio actualizado.
 
 ## 🔄 Actualizaciones recientes
 
-- `2026-12-13` · **isi-2008-algebra-y-geometria-analitica** — Merge pull request #4 from apuntes-frre/claude/transcribir-algebra-y-geometria-analitica-unidad-2-matrices
+- `2026-12-20` · **isi-2008-arquitectura-de-computadoras** — Merge pull request #2 from apuntes-frre/claude/transcribir-arquitectura-de-computadoras-practica-codificacion-y-combinacionales
+- `2026-12-18` · **isi-2008-gestion-de-datos** — Merge pull request #11 from apuntes-frre/claude/transcribir-gestion-de-datos-borrador-diagrama-de-vehiculos
+- `2026-12-15` · **isi-2008-algebra-y-geometria-analitica** — Merge pull request #5 from apuntes-frre/claude/transcribir-algebra-y-geometria-analitica-unidad-3-determinantes
 - `2026-12-06` · **isi-2008-matematica-discreta** — Merge pull request #1 from apuntes-frre/claude/transcribir-matematica-discreta-planificacion-y-tp-2015
 - `2026-12-01` · **isi-2008-sistemas-y-organizaciones** — Merge pull request #1 from apuntes-frre/claude/transcribir-sistemas-y-organizaciones-guia-tp-y-apunte-de-catedra
-- `2026-11-30` · **isi-2008-analisis-matematico-i** — Merge pull request #1 from apuntes-frre/claude/transcribir-analisis-matematico-i-teoria-practica-y-ranking
-- `2026-11-29` · **isi-2008-gestion-de-datos** — Merge pull request #10 from apuntes-frre/claude/transcribir-gestion-de-datos-apunte-sql-programa-y-parciales
 
 ---
 
 <sub>
-🗓 Última actualización: 2026-12-13 ·
+🗓 Última actualización: 2026-12-20 ·
 📚 35 materias ·
 🎓 1 carrera ·
 📆 1 plan
