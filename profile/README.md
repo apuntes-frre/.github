@@ -65,7 +65,7 @@ Espacio colaborativo para compartir y mantener material de estudio actualizado.
 
 ## 🔄 Actualizaciones recientes
 
-- `2026-12-20` · **isi-2008-arquitectura-de-computadoras** — Merge pull request #2 from apuntes-frre/claude/transcribir-arquitectura-de-computadoras-practica-codificacion-y-combinacionales
+- `2026-12-26` · **isi-2008-arquitectura-de-computadoras** — Merge pull request #7 from apuntes-frre/codex/transcribir-arquitectura-de-computadoras-alu-cisc-risc
 - `2026-12-18` · **isi-2008-gestion-de-datos** — Merge pull request #11 from apuntes-frre/claude/transcribir-gestion-de-datos-borrador-diagrama-de-vehiculos
 - `2026-12-15` · **isi-2008-algebra-y-geometria-analitica** — Merge pull request #5 from apuntes-frre/claude/transcribir-algebra-y-geometria-analitica-unidad-3-determinantes
 - `2026-12-06` · **isi-2008-matematica-discreta** — Merge pull request #1 from apuntes-frre/claude/transcribir-matematica-discreta-planificacion-y-tp-2015
@@ -74,7 +74,7 @@ Espacio colaborativo para compartir y mantener material de estudio actualizado.
 ---
 
 <sub>
-🗓 Última actualización: 2026-12-20 ·
+🗓 Última actualización: 2026-12-26 ·
 📚 35 materias ·
 🎓 1 carrera ·
 📆 1 plan
